@@ -10,4 +10,6 @@ FROM alpine:3.11
 
 COPY --from=builder /app/target/x86_64-unknown-linux-musl/release/echo_server /app/
 
+EXPOSE 4000
+
 CMD ["/app/echo_server"]
